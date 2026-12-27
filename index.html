@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahita Bontu</title>
+<meta name="description" content="Mahita Bontu is a computer engineer at the University of Florida researching photonic chips.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Fraunces:opsz,wght,SOFT@9..144,400..500,100&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="chip" role="img" aria-label="A metal computer processor engraved with Mahita Bontu, mounted on a circuit board"></canvas>
+<div class="shade"></div>
+<nav aria-label="Main"><b><a href="#home">Mahita Bontu</a></b><div><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<main>
+ <section id="home"><div>
+  <h1>Mahita Bontu</h1>
+  <p class="lead">I'm a computer engineering student at the University of Florida. I research photonic chips, and I like building things with other people.</p>
+  <div class="act"><a class="btn main" href="#projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
+  <p class="note">Tap the chip.</p>
+ </div></section>
+ <section id="about"><div>
+  <h2>What's under the lid</h2>
+  <p>I am a computer engineering student in the Honors Program at the University of Florida and a photonic chip researcher at the Florida Semiconductor Institute. My interests are photonics and quantum computing, and I plan to work on the next generation of computing hardware.</p>
+  <p>I also craft. It's a lot like chip design: you work small and you build in layers. For movies, check out my <a class="in" href="https://letterboxd.com/mahitabontu/" target="_blank" rel="noopener">Letterboxd</a>.</p>
+ </div></section>
+ <section id="research"><div>
+  <h2>Research</h2>
+  <p class="meta">Photonics Lab, Florida Semiconductor Institute, with Prof. Volker Sorger. August 2026 to now.</p>
+  <p>Most chips move data as electricity through metal wires, which uses power and makes heat. Photonic chips move it as light. I'm working on using that to run AI.</p>
+  <dl class="work">
+   <dt>My publication</dt><dd><a class="in" href="https://doi.org/10.1007/978-3-032-28469-3_13" target="_blank" rel="noopener">Cross-Model Study of LLM Capabilities for Phishing Content Generation</a>. Sole author, Springer Nature, 2026. Top 5% scientific indexation.</dd>
+   <dt>Microrings and light engines</dt><dd>I test microring modulators on a probe station, sending laser light into the chip through a fiber array. These tiny rings turn electrical data into light. Light engines use modulators like these to move data between chips in AI data centers.</dd>
+   <dt>Photonic ASICs</dt><dd>An ASIC is a chip made for one job. I study speed, latency and memory tradeoffs for a photonic AI accelerator, develop phasing and resistance algorithms for its Photonic Processing Unit, and support chip design in Cadence.</dd>
+   <dt>Photonic chips in space</dt><dd>Before I joined, Prof. Sorger's team <a class="in" href="https://news.ufl.edu/2025/10/chips-in-space/" target="_blank" rel="noopener">sent photonic AI chips to the International Space Station</a> to see how they handle radiation. Chips that hold up could run AI on satellites, spacecraft and data centers in orbit.</dd>
+  </dl>
+ </div></section>
+ <section id="projects"><div>
+  <h2>Projects</h2>
+  <div class="tabs" role="tablist" aria-label="Projects">
+   <button role="tab" id="tab-0" aria-controls="panel-0" style="--c:#b3179b">GuardianAngel</button>
+   <button role="tab" id="tab-1" aria-controls="panel-1" style="--c:#007d8a">Stub</button>
+  </div>
+  <div class="panels">
+   <div role="tabpanel" id="panel-0" aria-labelledby="tab-0"><a class="shot" href="https://www.youtube.com/watch?v=7BHMvuWQpUo&amp;t=9s" target="_blank" rel="noopener" aria-label="Watch the GuardianAngel demo on YouTube"><img src="img/guardianangel.jpg" width="960" height="540" alt="GuardianAngel map of Austin with buttons for morning, afternoon, evening and night"></a><h3>GuardianAngel</h3><p>A safety map for women. People report problems like harassment or poor lighting, and the map shows which areas are riskier at each time of day. Reports count more once others confirm them.</p><dl><dt>My part</dt><dd>Designed and built it from scratch</dd><dt>Built with</dt><dd>React, Supabase, Leaflet</dd><dt>Recognition</dt><dd>ACM/CSTA Cutler-Bell Prize, $8,625, one of 3 awarded nationally</dd></dl><a class="btn main" href="https://guardianangel123.vercel.app/" target="_blank" rel="noopener">Live app</a> <a class="btn" href="https://www.youtube.com/watch?v=7BHMvuWQpUo&amp;t=9s" target="_blank" rel="noopener">Video demo</a> <a class="btn" href="https://github.com/MahitaBontu/GuardianAngel" target="_blank" rel="noopener">Code</a></div>
+   <div role="tabpanel" id="panel-1" aria-labelledby="tab-1"><a class="shot" href="https://www.youtube.com/watch?v=mgagEb78FIw" target="_blank" rel="noopener" aria-label="Watch the Stub demo on YouTube"><img src="img/stub.jpg" width="960" height="540" alt="Stub showing a $48,000 demo invoice and the $936.99 estimated cost of waiting 75 days"></a><h3>Stub</h3><p>Small businesses lose money when invoices get paid late. Stub scans an invoice, works out what the delay costs, and drafts a message asking for better terms. I made it with three teammates at SwampHacks XII.</p><dl><dt>My part</dt><dd>Backend, past-invoice lookup for the negotiation letters, and deployment</dd><dt>Built with</dt><dd>TypeScript, Express, Gemini, Nessie API</dd></dl><a class="btn main" href="https://stub-alpha.vercel.app" target="_blank" rel="noopener">Live app</a> <a class="btn" href="https://www.youtube.com/watch?v=mgagEb78FIw" target="_blank" rel="noopener">Video demo</a> <a class="btn" href="https://github.com/MahitaBontu/stub-" target="_blank" rel="noopener">Code</a></div>
+  </div>
+  <p class="note">Scroll, use the tabs, or press a block on the chip.</p>
+ </div></section>
+ <section id="experience"><div>
+  <h2>Experience</h2>
+  <ul class="list">
+   <li class="job"><span>May 2025 to Jan 2026</span><div><h3>AI Research Assistant, Carnegie Mellon McLearn Lab</h3><p>Researched how AI tutors can teach by asking questions, and reviewed 50+ academic sources.</p></div></li>
+   <li class="job"><span>May to Jul 2025</span><div><h3>Software Engineer Intern, Universal Tech Movement</h3><p>Worked on language-processing pipelines in Python that cut manual work by 40%.</p></div></li>
+   <li class="job"><span>Aug 2026 to now</span><div><h3>Open Hardware Team, IEEE</h3><p>Team member.</p></div></li>
+   <li class="job"><span>Expected May 2029</span><div><h3>B.S. Computer Engineering, University of Florida Honors</h3></div></li>
+   <li class="job"><span>Also</span><div><p>$15,000 grand prize, National League of Cities Youth Create Challenge (2024)</p></div></li>
+  </ul>
+ </div></section>
+ <section id="contact"><div>
+  <h2>Let's build something</h2>
+  <p>If you're hiring or want to build something together, email me.</p>
+  <div class="act"><a class="btn main" href="mailto:mahita.bontu@gmail.com">mahita.bontu@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/mahita-bontu" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/MahitaBontu" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://letterboxd.com/mahitabontu/" target="_blank" rel="noopener">Letterboxd</a></div>
+ </div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>window.THREE||document.write('<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"><\/script>')</script>
+<script src="main.js"></script>
+</body>
+</html>
